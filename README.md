@@ -13,11 +13,9 @@ This is a Python and SQL (through SQLite module in python) statistical model tha
 - Since I chose to do an investigation into the program's accuracy for the NEA, I am testing it against historical fixtures in a separate developer environment script that is solely used for testing. I don't need to worry about this for the normal program since it is used for any random match the user chooses, whilst in testing I am choosing a specific game so that I can filter its match ID and not include any data from after and including that game
 
 # Example Output
-<img width="1352" height="174" alt="750601245-49615861-0069-4bb2-b424-f40b017e7262" src="https://github.com/user-attachments/assets/27c279fb-83f7-444d-b96a-921960e9095f" />
-<img width="1357" height="638" alt="750599446-bf149664-9fc7-4491-a535-c9acdfd92d82" src="https://github.com/user-attachments/assets/626fe0db-96b8-4458-84db-2f80c8649128" />
 <img width="1331" height="657" alt="750599082-eb40e354-32c4-41ae-b8bc-fc8ce1a9292f" src="https://github.com/user-attachments/assets/ede2d4d5-5611-4ef6-8389-f5b34e716331" />
-
-
+<img width="1357" height="638" alt="750599446-bf149664-9fc7-4491-a535-c9acdfd92d82" src="https://github.com/user-attachments/assets/626fe0db-96b8-4458-84db-2f80c8649128" />
+<img width="1352" height="174" alt="750601245-49615861-0069-4bb2-b424-f40b017e7262" src="https://github.com/user-attachments/assets/27c279fb-83f7-444d-b96a-921960e9095f" />
 
 # Project Structure
 databaseMaker.py - creates sql tables and imports CSVs
