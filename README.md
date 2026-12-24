@@ -18,6 +18,7 @@ This is a Python and SQLite program that predicts Premier League match outcomes 
 <img width="1352" height="174" alt="750601245-49615861-0069-4bb2-b424-f40b017e7262" src="https://github.com/user-attachments/assets/27c279fb-83f7-444d-b96a-921960e9095f" />
 
 The first grid represents my Poisson distribution probabilities - to be used as weightings in the simulation
+
 The second grid represents my weighted Monte Carlo simulation results. Seeing how the two grids have very similar probabilities acts as a validation to the simulation's logic
 
 # Results of Historical Tests
