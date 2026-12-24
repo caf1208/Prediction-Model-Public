@@ -21,8 +21,9 @@ The first grid represents my Poisson distribution probabilities - to be used as 
 The second grid represents my weighted Monte Carlo simulation results. Seeing how the two grids have very similar probabilities acts as a validation to the simulation's logic
 
 # Results of Historical Tests
-**Tested between 2025/26 gameweeks 19-24 to reflect which will be tested in the current season. On top of that I have tested the final gameweek of 25/26 season to see how it works with a complete season of data
-**----
+Tested between 2025/26 gameweeks 19-24 to reflect which will be tested in the current season. On top of that I have tested the final gameweek of 25/26 season to see how it works with a complete season of data
+----
+
 # Project Structure
 databaseMaker.py - creates sql tables and imports CSVs
 
