@@ -1,12 +1,12 @@
 # Premier League Match Outcome and Scoreline Predictor
 
-This is a Python and SQLite program that predicts Premier League match outcomes and scorelines using historical data. Built completely from scratch in pure Python—without external maths or data libraries like NumPy or Pandas - to implement all of the underlying statistical formulas manually.
+This is a Python and SQLite program that predicts Premier League match outcomes and scorelines using historical data. Built completely in Python—without external maths or data libraries like NumPy or Pandas for my A Level Computer Science NEA, implementing all of the statistical formulas and simulation logic from scratch.
 
 # What it includes
 1. SQLite database 
-- When developing this, I wanted to use an API but they were either paid or had very small free calls avaliable, so I have used the database to store 6 seasons of historical match data from CSV datasets
+- When developing this, I wanted to use an API but they were either paid or had very small free calls available, so I have used the database to store 6 seasons of historical match data from CSV datasets - from https://www.football-data.co.uk/
 2. Time Weightings 
-- I use raw goal metrics for the league averages and home/away goals for/against averages and after weighting the different seasons' results I get 6 overall averages to use (home goals for/away average league wide, home team attack and defense strength, away team attack and defence strength) where the more recent seasons are weighed more heavily
+- I use raw goal metrics for the league averages and home/away goals for/against averages and after weighting the different seasons' results I get 6 overall averages to use (home goals for/away average league wide, home team attack and defence strength, away team attack and defence strength) where the more recent seasons are weighed more heavily
 3. Poisson Distribution and Monte Carlo Simulation
 - After putting those numbers into a Poisson Distribution, using the expected goal probabilities from that the program runs 10,000 Monte Carlo simulations for any current season fixture the user picks, then will output a probability grid of outcomes and then the win/loss/draw percentage/tally and the top 3 most likely outcomes
 4. Historical Testing and Data Leakage Prevention
@@ -35,3 +35,8 @@ databaseMakerDEV.py - creates sql tables and imports same CSVs as before but inc
 sqlhandlerDEV.py - does the same as the other sqlhandler but allows me to access individual fixtures, it should work for a normal random game if not in testing mode but I don't intend to use it for that reason purely for testing
 
 each season CSV - data to populate database
+
+# Future Improvements
+1. Change the time decay weighting to a gameweekly decay instead of a season - compared to a season or a day gameweek just makes more sense in my head as to what should work best, for the same reason I think I would keep in a season decay though, just a stronger decay between gameweek 1 of one season and gameweek 38 of the other.
+2. Create a way for this to work earlier in the season, as it stands, in the first few gameweeks teams that have no Premier League history like Coventry this season and the way my weighting works is multiplying their h/a goals f/a averages per season and having any of them as 0 means that the overall value will be 0. Therefore I want to incorporate Championship weightings for all of the newly promoted teams.
+3. I want to replace all of my self coded functions with library functions I wasn't able to use (NumPy, Pandas) so that I can learn the libraries I would need to use in real work 
