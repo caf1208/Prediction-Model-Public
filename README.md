@@ -22,6 +22,7 @@ The second grid represents my weighted Monte Carlo simulation results. Seeing ho
 
 # Results of Historical Tests
 Tested between 2025/26 gameweeks 19-24 to reflect which will be tested in the current season. On top of that I have tested the final gameweek of 25/26 season to see how it works with a complete season of data
+
 ----
 
 # Project Structure
